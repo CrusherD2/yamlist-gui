@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+build/
+dist/
+*.spec.bak
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+motion_list.bin
+motion_list.yml
